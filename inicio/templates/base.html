@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b5d">
+<title>{% block title %}CECyTEM | Sistema de seguimiento académico{% endblock %}</title>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% block extra_css %}{% endblock %}
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">C</div>
+    <div><small>EDUCACIÓN MEDIA SUPERIOR</small><b>CECyTEM · Portal académico</b></div>
+  </div>
+</header>
+
+{% block content %}{% endblock %}
+
+<footer>
+  <span><b>CECyTEM</b> · Portal académico demostrativo</span>
+  <span>Los registros se obtienen del archivo Excel.</span>
+</footer>
+<script src="{% static 'js/script.js' %}"></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>
